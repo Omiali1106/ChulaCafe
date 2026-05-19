@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chula Café - Café artesanal, ambiente cálido y sabor inolvidable en Tlalnepantla.">
+    <title>Chula Café | Experiencia Artesanal Premium</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <header class="navbar">
+        <div class="nav-brand">
+            Chula Café
+        </div>
+        <nav class="nav-links">
+            <a href="#about">Nosotros</a>
+            <a href="#menu">Menú</a>
+            <a href="#location">Ubicación</a>
+        </nav>
+        <button class="cart-toggle" id="cartToggle">
+            Carrito (<span id="cart-count">0</span>)
+        </button>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+            <div class="particles-container" id="particles"></div>
+            <div class="hero-content">
+                <h1 class="hero-title"><span class="line"><span class="word">Chula</span></span> <span class="line"><span class="word">Café</span></span></h1>
+                <p class="hero-subtitle">Café artesanal, ambiente cálido y sabor inolvidable en Tlalnepantla.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary magnetic">Ordenar ahora</a>
+                    <a href="#about" class="btn btn-secondary magnetic">Conocer más</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="line-down"></div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section section-padding">
+            <div class="container about-grid">
+                <div class="about-image-wrapper reveal-left">
+                    <img src="Imagenes/cafe-helado.jpg" alt="Café Helado Chula Café" class="about-img parallax-img">
+                </div>
+                <div class="about-text reveal-right">
+                    <h2 class="section-title">Nuestra Esencia</h2>
+                    <p>Somos un negocio familiar nacido de la pasión por los sabores auténticos. En Chula Café, cada taza y platillo cuenta una historia de tradición, ingredientes de calidad y el calor de un hogar.</p>
+                    <div class="stats-container">
+                        <div class="stat-item">
+                            <h3 class="stat-number">100%</h3>
+                            <p>Sabor Artesanal</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number">+5k</h3>
+                            <p>Clientes Felices</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section section-padding">
+            <div class="container">
+                <h2 class="section-title text-center reveal-up">Por qué elegirnos</h2>
+                <div class="features-grid">
+                    <div class="feature-card glass reveal-up">
+                        <div class="icon">☕</div>
+                        <h3>Café de Altura</h3>
+                        <p>Granos seleccionados y tostados a la perfección para tu taza.</p>
+                    </div>
+                    <div class="feature-card glass reveal-up" style="transition-delay: 0.1s;">
+                        <div class="icon">🥑</div>
+                        <h3>Ingredientes Frescos</h3>
+                        <p>Insumos del día para garantizar el mejor sabor en tus platillos.</p>
+                    </div>
+                    <div class="feature-card glass reveal-up" style="transition-delay: 0.2s;">
+                        <div class="icon">🤎</div>
+                        <h3>Ambiente Familiar</h3>
+                        <p>Un espacio cálido diseñado para que te sientas como en casa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section section-padding">
+            <div class="container">
+                <h2 class="section-title text-center reveal-up">Nuestro Menú</h2>
+                <div class="menu-filters reveal-up">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="desayunos">Desayunos</button>
+                    <button class="filter-btn" data-filter="comida">Ensaladas & Baguettes</button>
+                    <button class="filter-btn" data-filter="postres">Postres</button>
+                    <button class="filter-btn" data-filter="calientes">Bebidas Calientes</button>
+                    <button class="filter-btn" data-filter="frias">Bebidas Frías</button>
+                </div>
+                
+                <div class="menu-grid" id="menuGrid"></div>
+            </div>
+        </section>
+
+        <section id="location" class="location-section section-padding">
+            <div class="container location-grid">
+                <div class="location-info glass reveal-left">
+                    <h2 class="section-title">Encuéntranos</h2>
+                    <p class="address">📍 Río Hondo 22b, Hab Izcalli del Rio, 54130 Tlalnepantla, Méx.</p>
+                    <div class="hours">
+                        <h3>Horario</h3>
+                        <p>Lunes a Sábado: 8:00 AM - 9:00 PM</p>
+                        <p>Domingo: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                <div class="map-container reveal-right">
+                    <iframe class="dark-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3760.3644485579993!2d-99.186641!3d19.525866!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1f810787aeb43%3A0x67db2011b9322c36!2sR%C3%ADo%20Hondo%2022b%2C%20Hab%20Izcalli%20del%20Rio%2C%2054130%20Tlalnepantla%20de%20Baz%2C%20M%C3%A9x.!5e0!3m2!1ses-419!2smx!4v1700000000000" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="checkout-modal" id="customizeModal">
+        <div class="modal-content glass">
+            <button class="close-modal" id="closeCustomizeModal">×</button>
+            <h2 class="modal-title" id="customizeTitle">Personaliza tu pedido</h2>
+            <p class="section-label" id="customizeDesc" style="text-align: center; margin-top: -10px; margin-bottom: 20px;"></p>
+            
+            <div id="customizeOptionsContainer" class="customize-scroll-area">
+                </div>
+            
+            <div class="modal-total-display">
+                <span>Precio:</span>
+                <span id="customizePrice">$0.00</span>
+            </div>
+            <button class="btn btn-primary full-width" id="confirmCustomizationBtn">Añadir al Carrito</button>
+        </div>
+    </div>
+
+    <aside class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Tu Pedido</h2>
+            <button class="close-cart" id="closeCart">×</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotalValue">$0.00</span>
+            </div>
+            <button class="btn btn-primary full-width" id="checkoutBtn">Proceder al pago</button>
+        </div>
+    </aside>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="modal-content glass">
+            <button class="close-modal" id="closeModal">×</button>
+            <h2 class="modal-title">Detalles de Entrega</h2>
+            
+            <form id="whatsappForm">
+                <div class="form-group">
+                    <input type="text" id="waName" placeholder="Tu Nombre Completo" required>
+                </div>
+                
+                <p class="section-label">Tipo de Entrega</p>
+                <div class="custom-toggle-group">
+                    <label class="custom-toggle">
+                        <input type="radio" name="deliveryType" value="domicilio" checked>
+                        <span class="toggle-btn">Envío a Domicilio</span>
+                    </label>
+                    <label class="custom-toggle">
+                        <input type="radio" name="deliveryType" value="sucursal">
+                        <span class="toggle-btn">Recoger en Sucursal</span>
+                    </label>
+                </div>
+
+                <div class="form-group" id="addressGroup">
+                    <textarea id="waAddress" rows="2" placeholder="Dirección completa y referencias..."></textarea>
+                </div>
+
+                <p class="section-label">Método de Pago</p>
+                <div class="custom-toggle-group">
+                    <label class="custom-toggle">
+                        <input type="radio" name="paymentMethod" value="efectivo" checked>
+                        <span class="toggle-btn">Efectivo</span>
+                    </label>
+                    <label class="custom-toggle">
+                        <input type="radio" name="paymentMethod" value="tarjeta">
+                        <span class="toggle-btn">Tarjeta</span>
+                    </label>
+                    <label class="custom-toggle">
+                        <input type="radio" name="paymentMethod" value="transferencia">
+                        <span class="toggle-btn">Transferencia</span>
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <textarea id="waNotes" rows="2" placeholder="Comentarios adicionales..."></textarea>
+                </div>
+                
+                <div class="modal-total-display">
+                    <span>Total a pagar:</span>
+                    <span id="modalFinalTotal">$0.00</span>
+                </div>
+                
+                <button type="submit" class="btn btn-primary full-width">Confirmar Orden</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
