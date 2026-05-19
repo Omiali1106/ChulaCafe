@@ -396,4 +396,34 @@ document.addEventListener("DOMContentLoaded", () => {
         cart = []; updateCart(); checkoutModal.classList.remove('active');
         window.open(waURL, '_blank');
     });
+
+    // ==========================================
+    // 8. MENÚ MÓVIL (ISLA FLOTANTE)
+    // ==========================================
+    const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+    const mobileMenuIsland = document.getElementById('mobileMenuIsland');
+    const mobileMenuOverlay = document.getElementById('mobileMenuOverlay');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    if(mobileMenuToggle) {
+        // Abrir Menú
+        mobileMenuToggle.addEventListener('click', () => {
+            mobileMenuIsland.classList.add('active');
+            mobileMenuOverlay.classList.add('active');
+        });
+
+        // Cerrar al tocar fuera (overlay)
+        mobileMenuOverlay.addEventListener('click', () => {
+            mobileMenuIsland.classList.remove('active');
+            mobileMenuOverlay.classList.remove('active');
+        });
+
+        // Cerrar al tocar un enlace
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenuIsland.classList.remove('active');
+                mobileMenuOverlay.classList.remove('active');
+            });
+        });
+    }
 });
